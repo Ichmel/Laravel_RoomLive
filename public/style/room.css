@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+#room__container {
+  position: relative;
+  display: flex;
+  gap: 3rem;
+}
+
+
+.container {
+  margin-top: 90px;
+  height: clac(100vh - 74px);
+  width: 100%;
+  position: relative;
+}
+
+#members__container {
+  background-color: var(--primary-color);
+  border-right: 1px solid #797a79;
+  overflow-y: auto;
+  width: 90%;
+  max-width: 200px;
+  position: fixed;
+  height: 100%;
+  z-index: 999;
+}
+
+#members__count {
+  display: inline-block; /* Permet de définir la taille et le centrage */
+  width: 40px; /* Largeur du symbole */
+  height: 40px; /* Hauteur du symbole */
+  line-height: 40px; /* Aligne le texte verticalement */
+  background-color: #3498db; /* Couleur de fond */
+  color: white; /* Couleur du texte */
+  border-radius: 5px; /* Fait un cercle */
+  text-align: center; /* Centre le texte horizontalement */
+  font-size: 1.5rem; /* Taille de la police */
+  font-weight: bold; /* Met le texte en gras */
+  cursor: pointer; /* Change le curseur en main au survol */
+  transition: background-color 0.3s ease; /* Transition pour le changement de couleur */
+}
+
+#members__count:hover {
+  background-color: #f7fbfd; /* Change la couleur au survol */
+  color: #000;
+}
+
+
+
+#members__header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 1rem;
+  position: fixed;
+  font-size: 18px;
+  background-color: var(--secondary-color);
+  width:  168px;
+}
+
+#member__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 5rem;
+  padding-bottom: 6.5rem;
+}
+
+.members__list::-webkit-scrollbar {
+  height: 14px;
+}
+
+.member__wrapper {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  padding-left: 1em;
+}
+
+.green__icon {
+  display: block;
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background-color: #2aca3e;
+}
+
+.member_name{
+  font-size: 14px;
+  line-height: 0;
+}
+
+#messages__container {
+  height: calc(100vh - 85px);
+  background-color: var(--primary-color);
+  right: 0;
+  position: absolute;
+  width: 100%;
+  max-width: 20rem;
+  overflow-y: auto;
+  border-left: 1px solid #111;
+}
+
+#messages {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.message__wrapper:last-child {
+  margin-bottom: 6.5rem;
+}
+
+.message__wrapper {
+  display: flex;
+  gap: 10px;
+  margin: 1em;
+}
+
+.message__body {
+  background-color: #363739;
+  border-radius: 10px;
+  padding: 10px 15px;
+  width: fit-content;
+  max-width: 900px;
+}
+
+.message__body strong {
+  font-weight: 600;
+  color: #ede0e0;
+}
+
+.message__body__bot{
+  padding: 0 20px;
+  max-width: 900px;
+  color: #bdbdbd;
+}
+
+
+.message__author {
+  margin-right: 10px;
+  color: #2aca3e!important;
+
+}
+
+.message__author__bot {
+  margin-top: 20px;
+  margin-right: 10px;
+  color: var(--heading)!important;
+
+}
+
+.message__text {
+  margin: 0;
+}
+
+#message__form {
+  width: 23.2rem;
+  position: fixed;
+  bottom: 0;
+  display: block;
+  background-color: #1a1a1a;
+  padding: 1em;
+}
+
+#message__form input {
+  color: #fff;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  padding: 18px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #3f434a;
+}
+
+#message__form input:focus {
+  outline: none;
+}
+
+#message__form input::placeholder {
+  color: #707575;
+}
+
+#stream__container {
+  justify-self: center;
+  width: calc(100% - 20.5rem);
+  position: fixed;
+  left: 10px;
+  top: clac(100vh - 72px);
+  overflow-y: auto;
+  height: 100%;
+}
+
+#stream__box{
+  background-color: var(--secondary-color);
+  height: 80vh;
+  display: none;
+}
+
+#stream__box .video__container{
+  border: 2px solid #000;
+  border-radius: 0;
+  height: 100%!important;
+  width:100%!important;
+
+  background-size: 150px;
+}
+
+#stream__box video{
+  border-radius: 0;
+}
+
+#streams__container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+  margin-bottom: 225px;
+}
+
+.video__container{
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  border:2px solid var(--hero);
+  border-radius: 50%;
+  cursor: pointer;
+  overflow: hidden;
+  height: 150px;
+  width: 150px;
+
+ 
+}
+
+.video-player{
+  height: 100%;
+  width: 100%;
+}
+
+.video-player video{
+  border-radius: 50%;
+}
+
+
+
+.user-name {
+  position: absolute;
+  bottom: 5px; 
+  left: 60px; 
+  background-color: rgba(0, 0, 0, 0.5); /* Fond semi-transparent pour le texte */
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+
+#members__button {
+  display: block;
+}
+
+#members__container {
+  display: none;
+}
+
+@media (max-width: 1400px) {
+  .video__container{
+    height: 200px;
+    width: 200px;
+  }
+}
+
+@media (max-width: 1200px) {
+ 
+
+
+  #stream__container {
+    width: calc(100% - 25rem);
+    left: 0;
+  }
+}
+
+@media (max-width: 980px) {
+  #stream__container {
+    width: calc(100% - 20rem);
+    left: 0;
+  }
+  #messages__container {
+    max-width: 20rem;
+  }
+
+  #message__form {
+    width: 18.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #stream__container {
+    width: 100%;
+  }
+
+  .video__container{
+    height: 100px;
+    width: 100px;
+  }
+
+  #messages__container {
+    display: none;
+  }
+
+
+  #chat__button {
+    display: block;
+  }
+}
+
+#stream__box {
+  position: relative;
+}
+
+
+
+
+
+.stream__focus {
+  width: 100%;
+  height: 100%;
+}
+
+.stream__focus iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.stream__actions {
+  position: fixed;
+  bottom: 1rem;
+  border-radius: 8px;
+  background-color: #1a1a1a60;
+  padding: 1rem;
+  left: 40%;
+  display: none;
+  gap: 1rem;
+  transform: translateX(-50%);
+}
+
+.stream__actions a,
+.stream__actions button {
+  cursor: pointer;
+  background-color: #262625;
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
+}
+
+.stream__actions a svg,
+.stream__actions button svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: #ede0e0;
+}
+
+
+.stream__actions .quit-button{
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.quit-button {
+  display: flex; /* Utiliser Flexbox pour aligner les éléments */
+  justify-content: center; /* Centrer horizontalement */
+  align-items: center; /* Centrer verticalement */
+  cursor: pointer; /* Curseur pointeur pour le bouton */
+}
+
+.quit-button .quit {
+  margin: 0; /* Supprimer les marges par défaut */
+}
+
+
+.stream__actions a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1.2rem;
+}
+
+.stream__actions a.active,
+.stream__actions button.active,
+.stream__actions a:hover,
+.stream__actions button:hover {
+  background-color: var(--hero);
+}
+
+#join-btn{
+  background-color: #1c0c75;
+  font-size: 18px;
+  padding: 20px;
+  border: none;
+  color:#fff;
+
+  position: fixed;
+  bottom: 1rem;
+  border-radius: 8px;
+  left:40%;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+
+@media (max-width: 500px)  {
+  
+    #join-btn{
+      background-color: #1c0c75;
+      font-size: 16px;
+      padding:15px;
+      border: none;
+      color:#fff;
+    
+      position: fixed;
+      bottom: 1rem;
+      border-radius: 8px;
+      left:50%;
+      transform: translateX(-50%);
+      cursor: pointer;
+    }
+
+    
+  .stream__actions {
+    position: fixed;
+    bottom: 1rem;
+    border-radius: 8px;
+    background-color: #1a1a1a60;
+    left: 50%;
+    display: none;
+    gap: 1rem;
+    transform: translateX(-50%);
+    }
+
+
+  .stream__actions a,
+  .stream__actions button {
+    cursor: pointer;
+    background-color: #262625;
+    color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 0.7rem;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .stream__actions a svg,
+  .stream__actions button svg {
+    width: 1.3rem;
+    height: 1.3rem;
+    fill: #ede0e0;
+  }
+
+  .stream__actions .quit-button{
+    width: 1.3rem;
+    height: 1.3rem;
+  }
+
+
+  .stream__actions a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 1.2rem;
+  }
+
+  
+#members__count {
+  display: inline-block; /* Permet de définir la taille et le centrage */
+  width: 30px; /* Largeur du symbole */
+  height: 30px; /* Hauteur du symbole */
+  line-height: 30px; /* Aligne le texte verticalement */
+  background-color: #3498db; /* Couleur de fond */
+  color: white; /* Couleur du texte */
+  border-radius: 5px; /* Fait un cercle */
+  text-align: center; /* Centre le texte horizontalement */
+  font-size: 1.2rem; /* Taille de la police */
+  font-weight: bold; /* Met le texte en gras */
+  cursor: pointer; /* Change le curseur en main au survol */
+  transition: background-color 0.3s ease; /* Transition pour le changement de couleur */
+}
+}
+
+
+@media (max-width: 320px)  {
+  
+  #join-btn{
+    background-color: #1c0c75;
+    font-size: 16px;
+    padding:15px;
+    border: none;
+    color:#fff;
+  
+    position: fixed;
+    bottom: 1rem;
+    border-radius: 8px;
+    left:50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+  }
+
+  
+.stream__actions {
+  position: fixed;
+  bottom: 1rem;
+  border-radius: 8px;
+  background-color: #1a1a1a60;
+  left: 50%;
+  display: none;
+  gap: 0.5rem;
+  transform: translateX(-50%);
+  }
+
+
+.stream__actions a,
+.stream__actions button {
+  cursor: pointer;
+  background-color: #262625;
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.6rem;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
+}
+
+.stream__actions a svg,
+.stream__actions button svg {
+  width: 1rem;
+  height: 1rem;
+  fill: #ede0e0;
+}
+
+.stream__actions .quit-button{
+  width: 1rem;
+  height: 1rem;
+}
+
+
+.stream__actions a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.9rem;
+}
+}

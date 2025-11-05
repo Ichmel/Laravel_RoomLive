@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>RoomLive</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='style/home.css'>
+</head>
+
+<body>
+    <header id="nav">
+        <div class="nav--lists">
+            <a href="{{ url('home') }}">
+                <h3 id="logo" class="logo">
+                    <img src="image/logo.png" alt="Site Logo">
+                    <span>RoomLive</span>
+                </h3>
+            </a>
+        </div>
+
+        <div id="nav__links">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a aria-current="page" href="#">Accueil</a>
+                </li>
+                <li class="nav-item" id="create-room"></li>
+                <li class="nav-item">
+                    <a href="{{url('rejoindre') }}">Rejoindre</a>
+                </li>
+            </ul>
+
+            <button id="members__button">
+                <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M24 18v1h-24v-1h24zm0-6v1h-24v-1h24zm0-6v1h-24v-1h24z" fill="#ede0e0">
+                        <path d="M24 19h-24v-1h24v1zm0-6h-24v-1h24v1zm0-6h-24v-1h24v1z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class='row'>
+            <div id="slider2">
+                <div class="slide-container2">
+                    <marquee id="marquee-text" behavior="" direction="right">
+                    <svg class="email" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,250,250,1)"><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM12.0606 11.6829L5.64722 6.2377L4.35278 7.7623L12.0731 14.3171L19.6544 7.75616L18.3456 6.24384L12.0606 11.6829Z"></path></svg>
+                     roomLive@gmail.com</marquee>
+                    <img class="mySlides" src="image/w19.jpg">
+                    <div class="text-overlay">Solution de vidéoconférence qui transforme vos réunions en
+                        expériences simples et fluides. Rejoignez vos collègues et partenaires en ligne, sans
+                        téléchargement, avec une sécurité de niveau professionnel, une qualité audio et vidéo
+                        exceptionnelle, et des outils de collaboration avancés. Simplifiez vos communications et
+                        travaillez de manière plus intelligente avec RoomLive.
+                    </div>
+                    <marquee id="marquee-text" behavior="" direction="right">
+                    <svg class="email" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,251,251,1)"><path d="M21 16.42V19.9561C21 20.4811 20.5941 20.9167 20.0705 20.9537C19.6331 20.9846 19.2763 21 19 21C10.1634 21 3 13.8366 3 5C3 4.72371 3.01545 4.36687 3.04635 3.9295C3.08337 3.40588 3.51894 3 4.04386 3H7.5801C7.83678 3 8.05176 3.19442 8.07753 3.4498C8.10067 3.67907 8.12218 3.86314 8.14207 4.00202C8.34435 5.41472 8.75753 6.75936 9.3487 8.00303C9.44359 8.20265 9.38171 8.44159 9.20185 8.57006L7.04355 10.1118C8.35752 13.1811 10.8189 15.6425 13.8882 16.9565L15.4271 14.8019C15.5572 14.6199 15.799 14.5573 16.001 14.6532C17.2446 15.2439 18.5891 15.6566 20.0016 15.8584C20.1396 15.8782 20.3225 15.8995 20.5502 15.9225C20.8056 15.9483 21 16.1633 21 16.42Z"></path></svg>
+                    +228 92170265</marquee>
+                </div>
+            </div>
+
+            <div id="slider">
+                <p>Publicité</p>
+                <div class="slide-container">
+                    <img class="mySlides" src="image/w19.jpg">
+                    <div class="text-overlay2">
+                        https://onlinezombuy.com/home
+                    </div>
+                </div>
+
+                <div class="slide-container">
+                    <img class="mySlides" src="image/img1.jpg">
+                    <div class="text-overlay2">
+                        https://onlinezombuy.com/home
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row banner">
+                <div class="col-5">
+                    <img class="" src="image/img1.jpg">
+                </div>
+
+                <div class="col-5 title">
+                    <p>Inscriver sur RooLive Gratuitement dés Maintenant et profiter de : <br /></p>
+                    <span>Un accès simple et sécurisé aux réunions virtuelles, sans téléchargement. <br /></span>
+                    <span>Une sécurité de niveau professionnel et une disponibilité. <br /></span>
+                    <span>Une administration simple et une facilité d' organisation, une gestion. </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container fonct">
+            <div class="title">
+                <h2>Les fonctionnalités de réunion de RoomLive </h2>
+            </div>
+            <div class="row">
+                <div class="col-6">
+                    <div class="listes">
+                        <div class="list">
+                            <img class="ecran" src="image/video.png">
+                            <span>Organiser des réunions vidéo </span>
+                        </div>
+                        <p>Les réunions vidéo permettent aux participants de se connecter facilement et de communiquer
+                            en visioconférence et audioconférence, peu importe où ils se trouvent. Elles offrent une
+                            solution pratique et efficace pour les entreprises et les particuliers, facilitant la
+                            collaboration à distance. </p>
+                    </div>
+
+                    <div class="listes">
+                        <div class="list">
+                            <img class="ecran" src="image/ecran.png">
+                            <span>Partager de l' Ecran</span>
+                        </div>
+                        <p>Le partage d'écran est une fonctionnalité essentielle dans les réunions vidéo et les
+                            collaborations en ligne.</p>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <!-- Contenu supplémentaire si nécessaire -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <h2>RoomLive</h2>
+                    <p>RoomLive est une plateforme de vidéoconférence innovante, conçue pour offrir une expérience de
+                        réunion en ligne fluide et sécurisée. Avec RoomLive, organisez des réunions vidéo sans
+                        nécessiter de téléchargements ou d'installations supplémentaires.</p>
+                </div>
+
+                <div class="col-4">
+                    <h2>Les Liens Utiles</h2>
+                    <a href="#">Connecter</a><br>
+                    <a href="#">Rejoindre</a><br>
+                </div>
+
+                <div class="col-4">
+                    <h2>Contact</h2>
+                    <a href="#">
+                        <div class='social_link'>   
+                          <svg class="contact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,250,250,1)"><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM12.0606 11.6829L5.64722 6.2377L4.35278 7.7623L12.0731 14.3171L19.6544 7.75616L18.3456 6.24384L12.0606 11.6829Z"></path></svg>
+                          roolive@gmail.com 
+                        </div>
+                   </a >
+                    <a href="#"> 
+                        <div class='social_link'> 
+                             <svg class="contact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(248,242,242,1)"><path d="M12.001 2C6.47813 2 2.00098 6.47715 2.00098 12C2.00098 16.9913 5.65783 21.1283 10.4385 21.8785V14.8906H7.89941V12H10.4385V9.79688C10.4385 7.29063 11.9314 5.90625 14.2156 5.90625C15.3097 5.90625 16.4541 6.10156 16.4541 6.10156V8.5625H15.1931C13.9509 8.5625 13.5635 9.33334 13.5635 10.1242V12H16.3369L15.8936 14.8906H13.5635V21.8785C18.3441 21.1283 22.001 16.9913 22.001 12C22.001 6.47715 17.5238 2 12.001 2Z"></path></svg>Facebook
+                       </div>
+                    </a><br>
+                   
+                    <a href="#"> 
+                      <div class='social_link'> 
+                            <svg class="contact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,251,251,1)"><path d="M6.94048 4.99993C6.94011 5.81424 6.44608 6.54702 5.69134 6.85273C4.9366 7.15845 4.07187 6.97605 3.5049 6.39155C2.93793 5.80704 2.78195 4.93715 3.1105 4.19207C3.43906 3.44699 4.18654 2.9755 5.00048 2.99993C6.08155 3.03238 6.94097 3.91837 6.94048 4.99993ZM7.00048 8.47993H3.00048V20.9999H7.00048V8.47993ZM13.3205 8.47993H9.34048V20.9999H13.2805V14.4299C13.2805 10.7699 18.0505 10.4299 18.0505 14.4299V20.9999H22.0005V13.0699C22.0005 6.89993 14.9405 7.12993 13.2805 10.1599L13.3205 8.47993Z"></path></svg>  LinkedIn  
+                     </div>
+                    </a><br>
+                       
+                    <a href="#">  
+                      <div class='social_link'> 
+                            <svg class="contact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(255,254,254,1)"><path d="M12.2439 4C12.778 4.00294 14.1143 4.01586 15.5341 4.07273L16.0375 4.09468C17.467 4.16236 18.8953 4.27798 19.6037 4.4755C20.5486 4.74095 21.2913 5.5155 21.5423 6.49732C21.942 8.05641 21.992 11.0994 21.9982 11.8358L21.9991 11.9884L21.9991 11.9991C21.9991 11.9991 21.9991 12.0028 21.9991 12.0099L21.9982 12.1625C21.992 12.8989 21.942 15.9419 21.5423 17.501C21.2878 18.4864 20.5451 19.261 19.6037 19.5228C18.8953 19.7203 17.467 19.8359 16.0375 19.9036L15.5341 19.9255C14.1143 19.9824 12.778 19.9953 12.2439 19.9983L12.0095 19.9991L11.9991 19.9991C11.9991 19.9991 11.9956 19.9991 11.9887 19.9991L11.7545 19.9983C10.6241 19.9921 5.89772 19.941 4.39451 19.5228C3.4496 19.2573 2.70692 18.4828 2.45587 17.501C2.0562 15.9419 2.00624 12.8989 2 12.1625V11.8358C2.00624 11.0994 2.0562 8.05641 2.45587 6.49732C2.7104 5.51186 3.45308 4.73732 4.39451 4.4755C5.89772 4.05723 10.6241 4.00622 11.7545 4H12.2439ZM9.99911 8.49914V15.4991L15.9991 11.9991L9.99911 8.49914Z"></path></svg> YouTube
+                        </div>
+                    </a><br>
+                
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var slides = document.getElementsByClassName("slide-container");
+            var marquee = document.getElementById("marquee-text");
+
+            // Reset display for all slides and marquee
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            myIndex++;
+            if (myIndex > slides.length) {
+                myIndex = 1;
+            }
+
+            // Display current slide and marquee text
+            slides[myIndex - 1].style.display = "block";
+            marquee.style.display = "block"; // Assure que le marquee est visible
+
+            // Sync marquee behavior
+            marquee.start(); // Start marquee
+            setTimeout(function () {
+                marquee.stop(); // Stop marquee to sync with the next slide
+            }, 10000);
+
+            setTimeout(carousel, 10000); // Change image every 10 seconds
+        }
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            let displayEmail = sessionStorage.getItem('email');
+            let createRoomLink = document.getElementById('create-room');
+            const membersButton = document.getElementById('members__button');
+            const navLinks = document.querySelector('.navbar-nav');
+
+                if (displayEmail === null) {
+                    createRoomLink.innerHTML = '<a class="nav-link" href="/login" title="!...tout savoir sur le site...!">Creer une Réunion <i class="fa fa-check" aria-hidden="true" style="color:aquamarine;"></i></a>';
+                } else {
+                    createRoomLink.innerHTML = '<a class="nav-link" href="/dashboard" title="!...tout savoir sur le site...!">Tableau de Bord <i class="fa fa-check" aria-hidden="true" style="color:aquamarine;"></i></a>';
+                }
+
+
+            membersButton.addEventListener('click', function () {
+                navLinks.classList.toggle('nav-open');
+            });
+        });
+    </script>
+</body>
+
+</html>

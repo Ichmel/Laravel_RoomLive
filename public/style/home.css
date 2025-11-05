@@ -1,0 +1,601 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-color: #262625;
+  --secondary-color: #363739;
+  --hero: #0d0761;
+  --small: #272729;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+ 
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 0;
+  margin: 0;
+}
+
+.email {
+  width:24px;
+  height:24px;
+  margin-right: 8px;
+}
+
+#logo img {
+  height: 42px;
+}
+
+
+
+.logo span {
+  color: white;
+}
+
+#nav a {
+  text-decoration: none;
+}
+
+
+#nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #000000;
+  background-color: var(--small);
+  padding: 16px 5%;
+  z-index: 999;
+}
+
+#nav__links {
+  display: flex;
+  align-items: center;
+  column-gap: 3em;
+}
+
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  padding-left: 0;
+}
+
+.nav-item {
+  margin-left: 20px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.2em;
+}
+
+#members__button {
+  display: none;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+
+.row {
+  display: flex;
+  margin-top: 75px;
+}
+
+#slider2 {
+  height: 80vh;
+  width: 70%;
+}
+
+#slider2 img {
+  height: 60vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+
+#slider {
+  height: 80vh;
+  width: 30%;
+  padding-left: 5px;
+}
+
+#slider img {
+  height: 67vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+#slider p {
+  padding:5px;
+  color: white;
+  background-color: blue;
+  text-align:center;
+  font-size: 1.5rem;
+  font-weight:600;
+}
+
+
+marquee {
+  display: flex;
+  padding:7px;
+  color: white;
+  background-color: blue;
+  font-size: 1.3rem;
+  font-weight:500;
+  align-items: center;
+}
+
+
+
+#slider {
+  position: relative;
+}
+
+.slide-container {
+  position: relative;
+  display: none; /* Par défaut, cachez tous les conteneurs */
+}
+
+.mySlides {
+  width: 100%;
+  display: block;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  max-width: 40%;
+}
+
+
+.text-overlay2 {
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  transform: translate(-50%, -50%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  max-width: 100%;
+}
+
+
+
+.footer {
+  margin-top:50px;
+  border-top: 1px solid #000000;
+  background-color: var(--small);
+  color: white;
+  padding-bottom: 50px;
+}
+
+.footer h2 {
+  padding-bottom: 30px;
+ 
+}
+
+.footer a {
+  color: white;
+}
+
+.contact {
+  margin-right: 15px; /* Espace entre l'icône et le texte */
+  width: 30px; /* Taille de l'icône */
+  height: 35px;
+  
+}
+
+.social_link {
+  display: flex;
+  align-items: center; /* Centre le contenu verticalement */
+ 
+}
+
+
+.container {
+  width: 100%;
+  padding: 5px 5%;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.col-4 {
+  width: 30%;
+}
+
+
+.col-4 a {
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+
+
+.col-5 {
+  width: 50%;
+  padding: 5px;
+}
+
+.banner {
+  margin: 20px 5%;
+  
+}
+
+.banner img {
+  width: 500px;
+  height: 330px;
+  padding: 20px;
+}
+
+.title p{
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.banner span {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.title  span::before {
+  content: '•'; /* Utilise le point comme contenu */
+  color: blue; /* Définit la couleur du point */
+  margin-right: 5px; /* Espace entre le point et le texte */
+  font-size: 1.5em; /* Ajuste la taille du point si nécessaire */
+}
+
+.fonct .title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+}
+
+.fonct span {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.fonct p {
+  font-size: 1rem;
+}
+
+
+.col-6 {
+  width: 100%;
+  padding: 5px;
+}
+
+.listes {
+  margin-bottom: 30px;
+}
+
+.fonct img {
+  width: 30px;
+  height: 30px;
+}
+
+.list {
+  display: flex; /* Utilise Flexbox pour aligner les éléments horizontalement */
+  align-items: center; /* Aligne verticalement les éléments au centre */
+}
+
+.ecran {
+  margin-right: 20px; /* Ajoute un espace entre l'image et le texte */
+}
+
+
+@media (max-width: 992px) {
+  .navbar-nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 55px;
+    right: 0;
+    height: 100vh;
+    width: 220px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--small);
+    z-index: 999;
+    gap: 50px;
+  }
+
+  .navbar-nav.nav-open {
+    display: flex;
+  }
+
+  #members__button {
+    display: block;
+  }
+
+  
+.banner img {
+  width: 380px;
+  height: 250px;
+  padding: 10px;
+}
+
+
+.title p{
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.banner span {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+
+.cont {
+  display: block;
+  margin-top: 75px;
+}
+
+#slider2 {
+  height: 80vh;
+  width: 100%;
+}
+
+#slider2 img {
+  height: 60vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+
+#slider {
+  height: 80vh;
+  width: 100%;
+  padding-left:2px;
+ 
+}
+
+#slider img {
+  height: 67vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+#slider p {
+  padding:5px;
+  color: white;
+  background-color: blue;
+  text-align:center;
+  font-size: 1.5rem;
+  font-weight:600;
+}
+
+
+.text-overlay {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  transform: translate(-20%, -20%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  max-width: 40%;
+}
+
+}
+
+
+
+
+@media (max-width: 768px) {
+ 
+    
+  .banner img {
+    width: 300px;
+    height: 250px;
+    padding: 10px;
+  }
+
+
+  .title p{
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .banner span {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+
+
+  .fonct .title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+  }
+
+  .fonct span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .fonct p {
+    font-size: 0.9rem;
+  }
+
+}
+
+@media (max-width: 500px) {
+  #slider img {
+    height: 50vh; /* Ajuste la hauteur de l'image automatiquement selon la largeur */
+    width: 100%;  /* Garde la largeur à 100% pour s'adapter à la largeur de l'écran */
+    object-fit: cover; /* Assure que l'image reste bien cadrée */
+  }
+
+  #slider2 img {
+    height: 60vh; /* Ajuste la hauteur de l'image automatiquement selon la largeur */
+    width: 100%;  /* Garde la largeur à 100% pour s'adapter à la largeur de l'écran */
+    object-fit: cover; /* Assure que l'image reste bien cadrée */
+  }
+
+  .row {
+      flex-direction: column;
+  }
+
+  .col-4 {
+      width: 100%;
+      padding-top: 40px;
+    
+  }
+
+    
+  .col-4 a {
+    display: block;
+    margin-bottom: 1px;
+    text-decoration: none;
+  }
+
+  
+  .col-5 {
+    width: 100%;
+    padding-top: 20px;
+  }
+
+  .banner {
+    margin: 0px;
+    padding: 0px;
+    
+  }
+
+
+  .banner img {
+    width: 370px;
+    height: 250px;
+    padding: 10px;
+  }
+
+
+  .title p{
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .title h2 {
+    font-size: 1.3rem;
+  }
+
+  .banner span {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+
+
+  #slider {
+    height: 70vh;
+    width: 100%;
+    padding-left:0;
+  
+  }
+
+
+  #slider2 {
+    height: 80vh;
+    width: 100%;
+  
+  }
+
+  .text-overlay {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    transform: translate(-5%, -5%);
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    max-width: 100%;
+  }
+
+}
+
+
+@media (max-width: 375px) {
+
+  .logo span {
+    font-size:1.5;
+  }
+  #slider2 {
+    height: 80vh;
+    width: 410px;
+  }
+
+
+
+  #slider {
+    height: 80vh;
+    width: 410px;
+  }
+
+  #slider p {
+    padding:5px;
+    color: white;
+    background-color: blue;
+    text-align:center;
+    font-size: 1.5rem;
+    font-weight:600;
+  }
+
+  .col-5 {
+    width: 390px;
+  }
+
+  
+  .col-6 {
+    width: 380px;
+  }
+
+
+  
+  .footer {
+    border-top: 1px solid #000000;
+    background-color: var(--small);
+    color: white;
+    width: 410px;
+  }
+
+
+}
+
+
